@@ -1,0 +1,1 @@
+import { defineStore } from 'pinia'import { ref } from 'vue'import { DEFAULT_EXERCISES } from '@/constants/exercises'import type { IExerciseGroup } from '@/interfaces'export const useExercisesStore = defineStore('exercises', () => {  const exercises = ref<Array<IExerciseGroup>>(DEFAULT_EXERCISES)  return {    exercises,  }})

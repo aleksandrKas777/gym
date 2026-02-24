@@ -1,0 +1,1 @@
+import Home from '@/pages/Home.vue'import Training from '@/pages/Training.vue'export const enum ROUTE {  HOME = '/',  STATISTICS = '/statistics',  TRAINING = '/training',}export const routes = [  {    path: ROUTE.HOME,    component: Home,  },  { path: ROUTE.TRAINING, component: Training },]

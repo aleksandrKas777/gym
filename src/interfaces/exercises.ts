@@ -1,0 +1,1 @@
+export interface IExercise {  id: number | string  name: string}export interface IExerciseGroup {  id: number | string  name: string  exercises: Array<IExercise>}
