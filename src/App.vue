@@ -1,1 +1,1 @@
-<script setup lang="ts">  import Navigation from './components/Navigation.vue'</script><template>  <main class="mx-auto p-2">    <RouterView />  </main>  <Navigation /></template><style scoped></style>
+<script setup lang="ts">  import Navigation from './components/Navigation.vue'</script><template>  <main class="p-2">    <RouterView />  </main>  <Navigation /></template><style scoped></style>
